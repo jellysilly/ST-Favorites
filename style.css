@@ -1,0 +1,182 @@
+/* ---------- Toolbar under model selects ---------- */
+
+.stfav-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+    margin: 4px 0 2px;
+}
+
+.stfav-toolbar.stfav-disabled {
+    opacity: 0.5;
+}
+
+.stfav-toolbar .stfav-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    width: auto;
+    margin: 0;
+    padding: 3px 8px;
+    font-size: 0.85em;
+    white-space: nowrap;
+}
+
+.stfav-toolbar .stfav-star.stfav-active i {
+    color: gold;
+}
+
+.stfav-toolbar .stfav-mode.stfav-mode-custom {
+    border-color: var(--SmartThemeQuoteColor);
+}
+
+.stfav-toolbar .stfav-count:empty {
+    display: none;
+}
+
+.stfav-toolbar .stfav-count {
+    font-size: 0.85em;
+    opacity: 0.8;
+}
+
+/* ---------- Manager popup ---------- */
+
+.stfav-manager {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    text-align: left;
+}
+
+.stfav-manager h3 {
+    margin: 0;
+}
+
+.stfav-manager-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.stfav-manager-controls .stfav-search {
+    flex: 1 1 220px;
+    margin: 0;
+}
+
+.stfav-manager-controls .stfav-manager-mode {
+    flex: 0 1 220px;
+    margin: 0;
+}
+
+.stfav-manager-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    max-height: 60vh;
+    overflow-y: auto;
+}
+
+.stfav-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.stfav-row:hover,
+.stfav-row:focus-visible {
+    background-color: var(--white20a);
+    outline: none;
+}
+
+.stfav-row i {
+    flex: 0 0 auto;
+    opacity: 0.6;
+}
+
+.stfav-row.stfav-row-fav i {
+    color: gold;
+    opacity: 1;
+}
+
+.stfav-row-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.stfav-model-id,
+.stfav-missing {
+    opacity: 0.6;
+}
+
+.stfav-missing {
+    font-style: italic;
+}
+
+.stfav-empty {
+    opacity: 0.7;
+    padding: 6px 0;
+}
+
+/* ---------- Extension settings panel ---------- */
+
+.stfav-settings .inline-drawer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+#stfav_lists {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.stfav-list-item {
+    border: 1px solid var(--SmartThemeBorderColor);
+    border-radius: 8px;
+    padding: 6px 8px;
+}
+
+.stfav-list-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.stfav-list-head small {
+    opacity: 0.75;
+}
+
+.stfav-list-actions {
+    display: flex;
+    gap: 4px;
+    margin-left: auto;
+}
+
+.stfav-list-actions .menu_button {
+    margin: 0;
+}
+
+.stfav-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: 6px;
+}
+
+.stfav-chip {
+    font-size: 0.8em;
+    padding: 1px 8px;
+    border-radius: 10px;
+    background-color: var(--black30a);
+    border: 1px solid var(--SmartThemeBorderColor);
+    overflow-wrap: anywhere;
+}
